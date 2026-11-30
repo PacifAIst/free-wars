@@ -7,7 +7,9 @@ against a marching army of rats. Drag to move the swarm; it fires on its own. *B
 
 Includes a map editor to share your own maps.
 
-Important!! **We are looking for map designers (we only have dummy maps so far) to replace the initial dummy 44 maps, please contact us sending an issue, so we can make the game more enjoyable**. Try [f1 map]([url](https://github.com/PacifAIst/free-wars/commit/f0e103b9311c6043a4b2246cb39865588db91fa5)) with all the map editor's features (download or paste its link in the editor).
+Important!! **We are looking for map designers (we only have dummy maps so far) to replace the initial dummy 44 maps, please contact us sending an issue, so we can make the game more enjoyable**. 
+
+**NEW!** Try [f1 map]([url](https://github.com/PacifAIst/free-wars/commit/f0e103b9311c6043a4b2246cb39865588db91fa5)) with all the map editor's features (download or paste its link in the editor).
 
 Status: in development. See `PROGRESS.md` for what is built, `PLAN.md` for the milestone plan,
 `SPEC.md` for the original specification and `DESIGN_DECISIONS.md` for every deviation.
